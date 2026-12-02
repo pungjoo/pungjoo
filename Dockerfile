@@ -6,6 +6,22 @@ FROM nginxinc/nginx-unprivileged:1.27-alpine
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
 ssss
+sad
+as
+d
+sad
+wq
+dqwd
+q
+wd
+qd
+qw
+d
+qwd
+wq
+dqw
+qdw
+
 
 
 # 정적 페이지
