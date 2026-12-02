@@ -5,6 +5,8 @@ FROM nginxinc/nginx-unprivileged:1.27-alpine
 # 커스텀 설정으로 기본 설정 덮어쓰기
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
+ssss
+
 
 # 정적 페이지
 COPY html/ /usr/share/nginx/html/
